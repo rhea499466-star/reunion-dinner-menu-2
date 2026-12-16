@@ -1,0 +1,11 @@
+/* v17：长辈模式悬浮球缩小并固定在屏幕左侧。字号由 elder-mode-fixes.js 统一按原值放大。 */
+#app.elder-mode .elder-mode-toggle {
+  left: max(8px, env(safe-area-inset-left));
+  right: auto;
+  width: 82px;
+  min-height: 34px;
+  padding: 7px 8px;
+  font-size: 12px !important;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
